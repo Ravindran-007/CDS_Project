@@ -6,4 +6,8 @@ joblib
 uvicorn
 fastapi
 plotly
+matplotlib
+seaborn
+requests
+Pillow
 
